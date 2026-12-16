@@ -3,4 +3,4 @@ psutil
 flask
 requests
 aiogram
-telebot
+
